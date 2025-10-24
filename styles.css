@@ -1,0 +1,76 @@
+/* Override the primary button colors */
+.btn-primary {
+  background-color: white !important;
+  border-color: white !important;
+  color: black !important;
+}
+
+.btn-primary:hover {
+  background-color: #d2d2d2 !important;
+  border-color: #d2d2d2 !important;
+  opacity: 100;
+  color: black !important;
+}
+
+.btn-outline-primary{
+  background-color: white !important;
+  border-color: black !important;
+  color: black !important;
+}
+
+.btn-outline-primary:hover{
+  background-color: black !important;
+  border-color: black !important;
+  opacity: 100;
+  color: white !important;
+}
+
+.btn-outline-secondary {
+  background-color: transparent !important;
+  border-color: white !important;
+  color: white !important;
+  border-width: 1px;
+  font-weight: 450;
+}
+
+.btn-outline-secondary:hover {
+  background-color: white !important;
+  border-color: white !important;
+  color: black !important;
+}
+
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.featureBlock{
+    background-color: white;
+}
+
+.pricingBlock{
+    background-color: white;
+}
+
+.webFooter{
+  background-color:transparent;
+}
